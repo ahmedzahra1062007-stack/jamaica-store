@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>لوحة تحكم | 𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store Admin</title>
+  <title>لوحة تحكم لايف | 𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store Admin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Oswald:wght@500;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
@@ -19,7 +19,6 @@
       --accent-text: #0a0a0a;
       --danger: #e11d48;
       --success: #22c55e;
-      --gold: #facc15;
     }
     [data-theme="light"] {
       --bg: #f4f4f5;
@@ -32,194 +31,68 @@
       --accent-text: #ffffff;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Cairo', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-    }
+    body { font-family: 'Cairo', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; }
     .brand-font { font-family: 'UnifrakturMaguntia', Georgia, serif; }
     .gta-font { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 1.5px; }
 
-    /* Login Screen */
-    #loginScreen {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .login-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 36px 28px;
-      width: min(400px, 100%);
-      text-align: center;
-    }
+    #loginScreen { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .login-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 36px 28px; width: min(420px, 100%); text-align: center; }
 
-    /* App Layout */
     #appScreen { display: none; min-height: 100vh; }
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 14px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; position: sticky; top: 0; z-index: 20; }
     .container { max-width: 1200px; margin: 0 auto; padding: 24px 20px; }
 
-    .btn {
-      background: var(--accent);
-      color: var(--accent-text);
-      border: none;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-    .btn-outline {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-    .btn-danger {
-      background: transparent;
-      color: var(--danger);
-      border: 1px solid var(--danger);
-      padding: 5px 10px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
+    .btn { background: var(--accent); color: var(--accent-text); border: none; padding: 10px 18px; border-radius: 8px; font-family: inherit; font-weight: 800; font-size: 0.9rem; cursor: pointer; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; font-family: inherit; font-weight: 700; font-size: 0.85rem; cursor: pointer; }
+    .btn-danger { background: transparent; color: var(--danger); border: 1px solid var(--danger); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 0.8rem; font-weight: 700; }
 
-    /* Stats */
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-    }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
     .stat-card .val { font-size: 1.7rem; font-weight: 900; }
     .stat-card .lbl { font-size: 0.82rem; color: var(--muted); }
 
-    /* Tabs */
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-    }
-    .tab-btn {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .tab-btn.active {
-      background: var(--accent);
-      color: var(--accent-text);
-      border-color: var(--accent);
-    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+    .tab-btn { background: transparent; color: var(--muted); border: 1px solid var(--border); padding: 8px 16px; border-radius: 999px; font-family: inherit; font-weight: 700; cursor: pointer; }
+    .tab-btn.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
 
-    /* Forms & Panels */
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+    .panel h3 { margin-bottom: 14px; font-size: 1.05rem; }
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
     .field label { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
-    .field input, .field select {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.9rem;
-      outline: none;
-    }
+    .field input, .field select, .field textarea { background: var(--bg); color: var(--text); border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; font-family: inherit; font-size: 0.9rem; outline: none; }
+    .field input[type="color"] { padding: 4px; height: 42px; cursor: pointer; }
 
-    /* Tables */
     .table-wrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
     th, td { text-align: start; padding: 12px; border-bottom: 1px solid var(--border); }
     th { color: var(--muted); font-size: 0.8rem; }
-    .badge {
-      display: inline-block;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 800;
-      background: var(--surface-2);
-    }
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--accent);
-      color: var(--accent-text);
-      padding: 10px 22px;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 0.9rem;
-      display: none;
-      z-index: 99;
-    }
-    @media (max-width: 768px) {
-      .grid-2, .grid-3 { grid-template-columns: 1fr; }
-    }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; background: var(--surface-2); }
+    .live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--success); margin-inline-end: 6px; }
+    .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--accent); color: var(--accent-text); padding: 10px 22px; border-radius: 999px; font-weight: 800; font-size: 0.9rem; display: none; z-index: 99; box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+    @media (max-width: 768px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
 
-  <!-- Login Screen -->
+  <!-- Firebase Auth Login Screen -->
   <div id="loginScreen">
     <div class="login-card">
       <div class="brand-font" style="font-size:2.4rem;">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</div>
-      <div class="gta-font" style="color:var(--muted); font-size:0.85rem; margin-bottom:24px;">PRIVATE ADMIN PANEL</div>
+      <div class="gta-font" style="color:var(--muted); font-size:0.85rem; margin-bottom:24px;">FIREBASE LIVE ADMIN</div>
       <form id="loginForm">
         <div class="field" style="text-align:start;">
-          <label>كلمة مرور لوحة التحكم</label>
+          <label>البريد الإلكتروني (من Firebase Users)</label>
+          <input type="email" id="emailInput" placeholder="admin@gmail.com" required />
+        </div>
+        <div class="field" style="text-align:start;">
+          <label>كلمة المرور</label>
           <input type="password" id="passInput" placeholder="••••••••" required />
         </div>
-        <p id="loginErr" style="color:var(--danger); font-size:0.85rem; margin-bottom:10px; display:none;">كلمة المرور غلط!</p>
-        <button type="submit" class="btn" style="width:100%;">دخول آمن</button>
+        <p id="loginErr" style="color:var(--danger); font-size:0.85rem; margin-bottom:10px; display:none;"></p>
+        <button type="submit" class="btn" id="loginBtn" style="width:100%;">دخول آمن</button>
       </form>
     </div>
   </div>
@@ -228,10 +101,11 @@
   <div id="appScreen">
     <header>
       <div style="display:flex; align-items:center; gap:12px;">
-        <span class="brand-font" style="font-size:1.5rem;">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</span>
-        <span class="badge">ADMIN</span>
+        <span class="brand-font" style="font-size:1.5rem;" id="adminBrandLabel">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</span>
+        <span class="badge"><span class="live-dot"></span>LIVE</span>
       </div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <span id="userEmailBadge" style="font-size:0.8rem; color:var(--muted);"></span>
         <a href="index.html" target="_blank"><button class="btn-outline">معاينة الستور ↗</button></a>
         <button class="btn-outline" id="themeBtn">☀️</button>
         <button class="btn-outline" id="logoutBtn" style="color:var(--danger);">خروج</button>
@@ -244,34 +118,23 @@
       <div class="tabs">
         <button class="tab-btn active" data-tab="products">المنتجات والتراكات</button>
         <button class="tab-btn" data-tab="promos">العروض وأكواد الخصم</button>
-        <button class="tab-btn" data-tab="orders">الأوردرات</button>
-        <button class="tab-btn" data-tab="settings">الإعدادات والشحن</button>
+        <button class="tab-btn" data-tab="orders">الأوردرات (لايف)</button>
+        <button class="tab-btn" data-tab="design">تخصيص الستور والهوية</button>
+        <button class="tab-btn" data-tab="shipping">الشحن والتواصل</button>
       </div>
 
       <!-- TAB 1: PRODUCTS -->
       <section id="tab-products">
         <div class="panel">
-          <h3 style="margin-bottom:14px;">+ إضافة تراك / منتج جديد</h3>
+          <h3>+ إضافة تراك / منتج جديد (بيظهر فوراً للعملاء)</h3>
           <form id="productForm">
             <div class="grid-2">
-              <div class="field">
-                <label>اسم المنتج (عربي)</label>
-                <input type="text" id="pNameAr" placeholder="تراك غروف أسود" required />
-              </div>
-              <div class="field">
-                <label>اسم المنتج (إنجليزي)</label>
-                <input type="text" id="pNameEn" placeholder="Grove Black Track" required />
-              </div>
+              <div class="field"><label>اسم المنتج (عربي)</label><input type="text" id="pNameAr" placeholder="تراك غروف أسود" required /></div>
+              <div class="field"><label>اسم المنتج (إنجليزي)</label><input type="text" id="pNameEn" placeholder="Grove Black Track" required /></div>
             </div>
             <div class="grid-3">
-              <div class="field">
-                <label>السعر بعد الخصم (جنيه)</label>
-                <input type="number" id="pPrice" min="1" required />
-              </div>
-              <div class="field">
-                <label>السعر قبل الخصم (اختياري)</label>
-                <input type="number" id="pOldPrice" min="0" placeholder="مثلاً 1100" />
-              </div>
+              <div class="field"><label>السعر الحالي (جنيه)</label><input type="number" id="pPrice" min="1" required /></div>
+              <div class="field"><label>السعر قبل الخصم (اختياري)</label><input type="number" id="pOldPrice" min="0" placeholder="مثلاً 1100" /></div>
               <div class="field">
                 <label>القسم</label>
                 <select id="pCategory">
@@ -283,60 +146,36 @@
               </div>
             </div>
             <div class="grid-2">
-              <div class="field">
-                <label>رابط الصورة (URL اختياري)</label>
-                <input type="url" id="pImgUrl" placeholder="https://..." />
-              </div>
-              <div class="field">
-                <label>أو ارفع صورة من جهازك</label>
-                <input type="file" id="pImgFile" accept="image/*" />
-              </div>
+              <div class="field"><label>رابط الصورة (URL اختياري - يُفضل Imgur/Postimages)</label><input type="url" id="pImgUrl" placeholder="https://..." /></div>
+              <div class="field"><label>المقاسات (مفصولة بفاصلة)</label><input type="text" id="pSizes" value="S,M,L,XL,XXL" /></div>
             </div>
-            <button type="submit" class="btn">حفظ المنتج</button>
+            <button type="submit" class="btn">نشر المنتج لايف</button>
           </form>
         </div>
-
         <div class="panel table-wrap">
           <table>
-            <thead>
-              <tr><th>المنتج</th><th>القسم</th><th>السعر</th><th>قبل الخصم</th><th>إجراء</th></tr>
-            </thead>
+            <thead><tr><th>المنتج</th><th>القسم</th><th>السعر</th><th>قبل الخصم</th><th>حذف</th></tr></thead>
             <tbody id="productsTable"></tbody>
           </table>
         </div>
       </section>
 
-      <!-- TAB 2: PROMOS & BANNERS -->
+      <!-- TAB 2: PROMOS -->
       <section id="tab-promos" style="display:none;">
         <div class="panel">
-          <h3 style="margin-bottom:14px;">+ إنشاء كود خصم (Promo Code)</h3>
+          <h3>+ إنشاء كود خصم (Promo Code)</h3>
           <form id="promoForm">
             <div class="grid-3">
-              <div class="field">
-                <label>كود الخصم (مثال: GROVE15)</label>
-                <input type="text" id="promoCode" style="text-transform:uppercase;" required />
-              </div>
-              <div class="field">
-                <label>نسبة الخصم (%)</label>
-                <input type="number" id="promoPercent" min="1" max="90" required />
-              </div>
-              <div class="field">
-                <label>الحالة</label>
-                <select id="promoActive">
-                  <option value="true">مفعّل</option>
-                  <option value="false">موقوف</option>
-                </select>
-              </div>
+              <div class="field"><label>الكود (مثال: GROVE15)</label><input type="text" id="promoCode" style="text-transform:uppercase;" required /></div>
+              <div class="field"><label>نسبة الخصم (%)</label><input type="number" id="promoPercent" min="1" max="90" required /></div>
+              <div class="field"><label>الحالة</label><select id="promoActive"><option value="true">مفعّل</option><option value="false">موقوف</option></select></div>
             </div>
-            <button type="submit" class="btn">إضافة الكود</button>
+            <button type="submit" class="btn">حفظ الكود لايف</button>
           </form>
         </div>
-
         <div class="panel table-wrap">
           <table>
-            <thead>
-              <tr><th>الكود</th><th>الخصم</th><th>الحالة</th><th>إجراء</th></tr>
-            </thead>
+            <thead><tr><th>الكود</th><th>الخصم</th><th>الحالة</th><th>حذف</th></tr></thead>
             <tbody id="promosTable"></tbody>
           </table>
         </div>
@@ -346,95 +185,107 @@
       <section id="tab-orders" style="display:none;">
         <div class="panel table-wrap">
           <table>
-            <thead>
-              <tr><th>#</th><th>العميل</th><th>الطلبات</th><th>الكود</th><th>الإجمالي</th><th>الحالة</th></tr>
-            </thead>
+            <thead><tr><th>#</th><th>العميل</th><th>الطلبات</th><th>الكود</th><th>الإجمالي</th><th>الحالة</th></tr></thead>
             <tbody id="ordersTable"></tbody>
           </table>
         </div>
       </section>
 
-      <!-- TAB 4: SETTINGS & SHIPPING -->
-      <section id="tab-settings" style="display:none;">
+      <!-- TAB 4: FULL STORE DESIGN & CONTENT -->
+      <section id="tab-design" style="display:none;">
         <div class="panel">
-          <h3 style="margin-bottom:14px;">إعدادات الشحن وبانر العروض</h3>
+          <h3>تخصيص كامل للستور (من غير ما تفتح الكود)</h3>
           <div class="grid-2">
-            <div class="field">
-              <label>سعر الشحن العادي (جنيه)</label>
-              <input type="number" id="sShippingFee" min="0" />
-            </div>
-            <div class="field">
-              <label>شحن مجاني عند طلب عدد قطع</label>
-              <input type="number" id="sFreeShipMin" min="1" />
-            </div>
+            <div class="field"><label>اسم الستور (اللوجو)</label><input type="text" id="sStoreName" /></div>
+            <div class="field"><label>شعار الهيرو الصغير (Hero Tag)</label><input type="text" id="sHeroTag" /></div>
           </div>
           <div class="grid-2">
-            <div class="field">
-              <label>نص بانر العرض (عربي)</label>
-              <input type="text" id="sBannerAr" placeholder="خصم 15% بكود GROVE15" />
-            </div>
-            <div class="field">
-              <label>نص بانر العرض (إنجليزي)</label>
-              <input type="text" id="sBannerEn" placeholder="15% OFF with code GROVE15" />
-            </div>
+            <div class="field"><label>العنوان الرئيسي (عربي)</label><input type="text" id="sHeroTitleAr" /></div>
+            <div class="field"><label>العنوان الرئيسي (إنجليزي)</label><input type="text" id="sHeroTitleEn" /></div>
           </div>
-          <div class="field">
-            <label>إظهار بانر العرض أعلى الستور؟</label>
-            <select id="sBannerOn">
-              <option value="true">نعم</option>
-              <option value="false">لا</option>
-            </select>
+          <div class="grid-2">
+            <div class="field"><label>الوصف (عربي)</label><textarea id="sHeroDescAr" rows="2"></textarea></div>
+            <div class="field"><label>الوصف (إنجليزي)</label><textarea id="sHeroDescEn" rows="2"></textarea></div>
           </div>
-          <div class="field" style="max-width:340px;">
-            <label>تغيير باسورد الداش بورد</label>
-            <input type="password" id="sNewPass" placeholder="اتركه فارغاً لو مش هتغيره" />
+          <div class="grid-3">
+            <div class="field"><label>لون التمييز (الأزرار/البانر)</label><input type="color" id="sAccentColor" /></div>
+            <div class="field"><label>إظهار بانر العروض أعلى الستور؟</label><select id="sBannerOn"><option value="true">نعم</option><option value="false">لا</option></select></div>
+            <div class="field"><label>الوضع الافتراضي للعملاء</label><select id="sDefaultTheme"><option value="dark">Dark (داكن)</option><option value="light">Light (فاتح)</option></select></div>
           </div>
-          <button class="btn" id="saveSettingsBtn">حفظ الإعدادات</button>
+          <div class="grid-2">
+            <div class="field"><label>نص بانر العروض (عربي)</label><input type="text" id="sBannerAr" /></div>
+            <div class="field"><label>نص بانر العروض (إنجليزي)</label><input type="text" id="sBannerEn" /></div>
+          </div>
+          <button class="btn" id="saveDesignBtn">حفظ ونشر التعديلات فوراً</button>
+        </div>
+      </section>
+
+      <!-- TAB 5: SHIPPING & CONTACT -->
+      <section id="tab-shipping" style="display:none;">
+        <div class="panel">
+          <h3>إعدادات الشحن والواتساب</h3>
+          <div class="grid-3">
+            <div class="field"><label>سعر الشحن العادي (جنيه)</label><input type="number" id="sShippingFee" min="0" /></div>
+            <div class="field"><label>شحن مجاني عند طلب عدد قطع</label><input type="number" id="sFreeShipMin" min="1" /></div>
+            <div class="field"><label>رقم واتساب (بكود الدولة: 2010...)</label><input type="text" id="sWhatsapp" placeholder="201000000000" /></div>
+          </div>
+          <button class="btn" id="saveShippingBtn">حفظ إعدادات الشحن</button>
         </div>
       </section>
     </main>
   </div>
 
-  <div class="toast" id="toast">تم الحفظ!</div>
+  <div class="toast" id="toast">تم الحفظ لايف!</div>
 
-  <script>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { getFirestore, collection, doc, getDoc, setDoc, addDoc, updateDoc, deleteDoc, onSnapshot, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDmlGjqW-iXhM1uZOb3v4-ketu0PXBW-pw",
+      authDomain: "jamaica-store.firebaseapp.com",
+      projectId: "jamaica-store",
+      storageBucket: "jamaica-store.firebasestorage.app",
+      messagingSenderId: "1061375005044",
+      appId: "1:1061375005044:web:5af29a9b5e5c3539b99c21"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
     const DEFAULT_SETTINGS = {
-      shippingFee: 60,
-      freeShipMinQty: 2,
+      storeName: '𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store',
+      heroTag: 'DROP 01 — GROVE STREET EDITION',
+      heroTitleAr: 'ملابس رياضية بستايل شوارع سانتوس',
+      heroTitleEn: 'Street-Ready Athletic Wear',
+      heroDescAr: 'تراكات جاهزة وخامات تقيلة للجيم والشارع بتصميم بسيط ومودرن. الدفع عند الاستلام لجميع المحافظات.',
+      heroDescEn: 'Ready-to-ship heavyweight tracks crafted for gym and street. Cash on Delivery nationwide.',
+      accentColor: '#ffffff',
+      defaultTheme: 'dark',
       bannerEnabled: true,
       bannerAr: 'شحن مجاني عند طلب قطعتين أو أكثر • استخدم كود GROVE15 لخصم 15%',
-      bannerEn: 'FREE shipping on 2+ items • Use code GROVE15 for 15% OFF'
+      bannerEn: 'FREE shipping on 2+ items • Use code GROVE15 for 15% OFF',
+      shippingFee: 60,
+      freeShipMinQty: 2,
+      whatsapp: ''
     };
-    const DEFAULT_PROMOS = [{ code: 'GROVE15', percent: 15, active: true }];
-    const DEFAULT_PRODUCTS = [
-      { id: 1, nameAr: 'تراك غروف أسود كلاسيك', nameEn: 'Grove Classic Black Track', price: 850, oldPrice: 1050, category: 'tracks', sizes: ['S','M','L','XL','XXL'], image: '' },
-      { id: 2, nameAr: 'تراك سانتوس أبيض مونوكروم', nameEn: 'Santos Mono White Track', price: 890, oldPrice: 0, category: 'tracks', sizes: ['M','L','XL'], image: '' },
-      { id: 3, nameAr: 'هودي هيفي ويت أسود', nameEn: 'Heavyweight Black Hoodie', price: 750, oldPrice: 900, category: 'hoodies', sizes: ['M','L','XL','XXL'], image: '' },
-      { id: 4, nameAr: 'تيشيرت بامب كوفر أوفر سايز', nameEn: 'Oversized Pump Cover Tee', price: 420, oldPrice: 0, category: 'oversized', sizes: ['S','M','L','XL'], image: '' }
-    ];
 
-    let products = JSON.parse(localStorage.getItem('js_products')) || DEFAULT_PRODUCTS;
-    let promos = JSON.parse(localStorage.getItem('js_promos')) || DEFAULT_PROMOS;
-    let orders = JSON.parse(localStorage.getItem('js_orders')) || [];
-    let settings = JSON.parse(localStorage.getItem('js_settings')) || DEFAULT_SETTINGS;
-    let adminPass = localStorage.getItem('js_admin_pass') || 'jamaica2026';
-    let theme = localStorage.getItem('js_theme') || 'dark';
-
-    const saveAll = () => {
-      localStorage.setItem('js_products', JSON.stringify(products));
-      localStorage.setItem('js_promos', JSON.stringify(promos));
-      localStorage.setItem('js_orders', JSON.stringify(orders));
-      localStorage.setItem('js_settings', JSON.stringify(settings));
-    };
+    let currentSettings = { ...DEFAULT_SETTINGS };
+    let productsCache = [];
+    let promosCache = [];
+    let ordersCache = [];
 
     const toast = (msg) => {
       const el = document.getElementById('toast');
       el.textContent = msg;
       el.style.display = 'block';
-      setTimeout(() => el.style.display = 'none', 2200);
+      setTimeout(() => el.style.display = 'none', 2400);
     };
 
     // Theme
+    let theme = localStorage.getItem('js_theme') || 'dark';
     const applyTheme = () => {
       document.documentElement.setAttribute('data-theme', theme);
       document.getElementById('themeBtn').textContent = theme === 'dark' ? '☀️' : '🌙';
@@ -443,135 +294,221 @@
     document.getElementById('themeBtn').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; applyTheme(); };
     applyTheme();
 
-    // Login
-    document.getElementById('loginForm').onsubmit = (e) => {
-      e.preventDefault();
-      if (document.getElementById('passInput').value === adminPass) {
-        document.getElementById('loginScreen').style.display = 'none';
-        document.getElementById('appScreen').style.display = 'block';
-        renderAll();
-      } else {
-        document.getElementById('loginErr').style.display = 'block';
-      }
-    };
-    document.getElementById('logoutBtn').onclick = () => {
-      document.getElementById('appScreen').style.display = 'none';
-      document.getElementById('loginScreen').style.display = 'flex';
-      document.getElementById('passInput').value = '';
-    };
-
     // Tabs
     document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.onclick = () => {
         document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        ['products','promos','orders','settings'].forEach(t => {
+        ['products','promos','orders','design','shipping'].forEach(t => {
           document.getElementById(`tab-${t}`).style.display = t === btn.dataset.tab ? 'block' : 'none';
         });
       };
     });
 
-    function renderAll() {
-      const revenue = orders.reduce((s, o) => s + o.total, 0);
-      document.getElementById('statsBar').innerHTML = `
-        <div class="stat-card"><div class="val">${products.length}</div><div class="lbl">المنتجات والتراكات</div></div>
-        <div class="stat-card"><div class="val">${promos.filter(p => p.active).length}</div><div class="lbl">أكواد خصم شغالة</div></div>
-        <div class="stat-card"><div class="val">${orders.length}</div><div class="lbl">إجمالي الأوردرات</div></div>
-        <div class="stat-card"><div class="val">${revenue}</div><div class="lbl">المبيعات (جنيه)</div></div>`;
+    // Auth
+    document.getElementById('loginForm').onsubmit = async (e) => {
+      e.preventDefault();
+      const err = document.getElementById('loginErr');
+      const btn = document.getElementById('loginBtn');
+      err.style.display = 'none';
+      btn.disabled = true;
+      btn.textContent = 'جاري الدخول...';
+      try {
+        await signInWithEmailAndPassword(auth, document.getElementById('emailInput').value.trim(), document.getElementById('passInput').value);
+      } catch (error) {
+        err.textContent = 'بيانات الدخول غير صحيحة أو تأكد من تفعيل Email/Password في Firebase.';
+        err.style.display = 'block';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'دخول آمن';
+      }
+    };
+    document.getElementById('logoutBtn').onclick = () => signOut(auth);
 
-      document.getElementById('productsTable').innerHTML = products.map(p => `
-        <tr>
-          <td><strong>${p.nameAr}</strong><br><small style="color:var(--muted)">${p.nameEn}</small></td>
-          <td>${p.category}</td>
-          <td>${p.price} EGP</td>
-          <td>${p.oldPrice ? `<s style="color:var(--muted)">${p.oldPrice} EGP</s>` : '-'}</td>
-          <td><button class="btn-danger" onclick="delProduct(${p.id})">حذف</button></td>
-        </tr>`).join('');
+    onAuthStateChanged(auth, async (user) => {
+      if (user) {
+        document.getElementById('loginScreen').style.display = 'none';
+        document.getElementById('appScreen').style.display = 'block';
+        document.getElementById('userEmailBadge').textContent = user.email;
+        await loadSettings();
+        subscribeLiveData();
+      } else {
+        document.getElementById('appScreen').style.display = 'none';
+        document.getElementById('loginScreen').style.display = 'flex';
+      }
+    });
 
-      document.getElementById('promosTable').innerHTML = promos.map((pr, i) => `
-        <tr>
-          <td><strong class="gta-font">${pr.code}</strong></td>
-          <td>${pr.percent}%</td>
-          <td><button class="btn-outline" onclick="togglePromo(${i})">${pr.active ? 'مفعّل ✓' : 'موقوف'}</button></td>
-          <td><button class="btn-danger" onclick="delPromo(${i})">حذف</button></td>
-        </tr>`).join('');
-
-      document.getElementById('ordersTable').innerHTML = orders.length ? orders.map((o, i) => `
-        <tr>
-          <td>#${o.id}</td>
-          <td><strong>${o.name}</strong><br><small style="color:var(--muted)">${o.phone} — ${o.address}</small></td>
-          <td>${o.items}</td>
-          <td>${o.promo || '-'}</td>
-          <td><strong>${o.total} EGP</strong></td>
-          <td>
-            <select onchange="setOrderStatus(${i}, this.value)" style="background:var(--bg);color:var(--text);border:1px solid var(--border);padding:5px;border-radius:6px;">
-              <option value="pending" ${o.status==='pending'?'selected':''}>قيد المراجعة</option>
-              <option value="shipped" ${o.status==='shipped'?'selected':''}>تم الشحن</option>
-              <option value="delivered" ${o.status==='delivered'?'selected':''}>تم التسليم</option>
-            </select>
-          </td>
-        </tr>`).join('') : `<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">لا توجد أوردرات بعد</td></tr>`;
-
-      document.getElementById('sShippingFee').value = settings.shippingFee;
-      document.getElementById('sFreeShipMin').value = settings.freeShipMinQty;
-      document.getElementById('sBannerAr').value = settings.bannerAr;
-      document.getElementById('sBannerEn').value = settings.bannerEn;
-      document.getElementById('sBannerOn').value = String(settings.bannerEnabled);
+    async function loadSettings() {
+      const snap = await getDoc(doc(db, 'config', 'store'));
+      if (snap.exists()) {
+        currentSettings = { ...DEFAULT_SETTINGS, ...snap.data() };
+      } else {
+        await setDoc(doc(db, 'config', 'store'), DEFAULT_SETTINGS);
+      }
+      fillSettingsForm();
     }
 
-    // Actions
-    window.delProduct = (id) => { products = products.filter(p => p.id !== id); saveAll(); renderAll(); toast('تم حذف المنتج'); };
-    window.delPromo = (i) => { promos.splice(i, 1); saveAll(); renderAll(); toast('تم حذف الكود'); };
-    window.togglePromo = (i) => { promos[i].active = !promos[i].active; saveAll(); renderAll(); };
-    window.setOrderStatus = (i, val) => { orders[i].status = val; saveAll(); toast('تم تحديث حالة الأوردر'); };
+    function fillSettingsForm() {
+      document.getElementById('adminBrandLabel').textContent = currentSettings.storeName;
+      document.getElementById('sStoreName').value = currentSettings.storeName;
+      document.getElementById('sHeroTag').value = currentSettings.heroTag;
+      document.getElementById('sHeroTitleAr').value = currentSettings.heroTitleAr;
+      document.getElementById('sHeroTitleEn').value = currentSettings.heroTitleEn;
+      document.getElementById('sHeroDescAr').value = currentSettings.heroDescAr;
+      document.getElementById('sHeroDescEn').value = currentSettings.heroDescEn;
+      document.getElementById('sAccentColor').value = currentSettings.accentColor;
+      document.getElementById('sDefaultTheme').value = currentSettings.defaultTheme;
+      document.getElementById('sBannerOn').value = String(currentSettings.bannerEnabled);
+      document.getElementById('sBannerAr').value = currentSettings.bannerAr;
+      document.getElementById('sBannerEn').value = currentSettings.bannerEn;
+      document.getElementById('sShippingFee').value = currentSettings.shippingFee;
+      document.getElementById('sFreeShipMin').value = currentSettings.freeShipMinQty;
+      document.getElementById('sWhatsapp').value = currentSettings.whatsapp || '';
+    }
 
-    document.getElementById('productForm').onsubmit = (e) => {
-      e.preventDefault();
-      const file = document.getElementById('pImgFile').files[0];
-      const url = document.getElementById('pImgUrl').value.trim();
-      const finish = (img) => {
-        products.unshift({
-          id: Date.now(),
-          nameAr: document.getElementById('pNameAr').value.trim(),
-          nameEn: document.getElementById('pNameEn').value.trim(),
-          price: Number(document.getElementById('pPrice').value),
-          oldPrice: Number(document.getElementById('pOldPrice').value) || 0,
-          category: document.getElementById('pCategory').value,
-          sizes: ['S','M','L','XL','XXL'],
-          image: img
+    function renderStats() {
+      const rev = ordersCache.reduce((s, o) => s + (Number(o.total) || 0), 0);
+      document.getElementById('statsBar').innerHTML = `
+        <div class="stat-card"><div class="val">${productsCache.length}</div><div class="lbl">المنتجات لايف</div></div>
+        <div class="stat-card"><div class="val">${promosCache.filter(p => p.active).length}</div><div class="lbl">أكواد خصم شغالة</div></div>
+        <div class="stat-card"><div class="val">${ordersCache.length}</div><div class="lbl">الأوردرات</div></div>
+        <div class="stat-card"><div class="val">${rev}</div><div class="lbl">المبيعات (جنيه)</div></div>`;
+    }
+
+    function subscribeLiveData() {
+      onSnapshot(query(collection(db, 'products'), orderBy('createdAt', 'desc')), (snap) => {
+        productsCache = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        document.getElementById('productsTable').innerHTML = productsCache.length ? productsCache.map(p => `
+          <tr>
+            <td><strong>${p.nameAr}</strong><br><small style="color:var(--muted)">${p.nameEn}</small></td>
+            <td>${p.category}</td>
+            <td>${p.price} EGP</td>
+            <td>${p.oldPrice ? `<s style="color:var(--muted)">${p.oldPrice} EGP</s>` : '-'}</td>
+            <td><button class="btn-danger" data-del-prod="${p.id}">حذف</button></td>
+          </tr>`).join('') : `<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:20px;">مفيش منتجات لسه، ضيف أول تراك فوق!</td></tr>`;
+        document.querySelectorAll('[data-del-prod]').forEach(btn => {
+          btn.onclick = async () => {
+            await deleteDoc(doc(db, 'products', btn.dataset.delProd));
+            toast('تم حذف المنتج لايف');
+          };
         });
-        saveAll(); renderAll(); document.getElementById('productForm').reset(); toast('تم إضافة المنتج بنجاح!');
-      };
-      if (file) {
-        const r = new FileReader();
-        r.onload = (ev) => finish(ev.target.result);
-        r.readAsDataURL(file);
-      } else finish(url);
+        renderStats();
+      });
+
+      onSnapshot(collection(db, 'promos'), (snap) => {
+        promosCache = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        document.getElementById('promosTable').innerHTML = promosCache.length ? promosCache.map(pr => `
+          <tr>
+            <td><strong class="gta-font">${pr.code}</strong></td>
+            <td>${pr.percent}%</td>
+            <td><button class="btn-outline" data-toggle-promo="${pr.id}" data-active="${pr.active}">${pr.active ? 'مفعّل ✓' : 'موقوف'}</button></td>
+            <td><button class="btn-danger" data-del-promo="${pr.id}">حذف</button></td>
+          </tr>`).join('') : `<tr><td colspan="4" style="text-align:center;color:var(--muted);padding:20px;">لا توجد أكواد خصم</td></tr>`;
+        document.querySelectorAll('[data-toggle-promo]').forEach(btn => {
+          btn.onclick = async () => {
+            await updateDoc(doc(db, 'promos', btn.dataset.togglePromo), { active: btn.dataset.active !== 'true' });
+            toast('تم تحديث الكود');
+          };
+        });
+        document.querySelectorAll('[data-del-promo]').forEach(btn => {
+          btn.onclick = async () => {
+            await deleteDoc(doc(db, 'promos', btn.dataset.delPromo));
+            toast('تم حذف الكود');
+          };
+        });
+        renderStats();
+      });
+
+      onSnapshot(query(collection(db, 'orders'), orderBy('createdAt', 'desc')), (snap) => {
+        ordersCache = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        document.getElementById('ordersTable').innerHTML = ordersCache.length ? ordersCache.map(o => `
+          <tr>
+            <td>#${o.orderNum || o.id.slice(-4)}</td>
+            <td><strong>${o.name}</strong><br><small style="color:var(--muted)">${o.phone} — ${o.address}</small></td>
+            <td>${o.items}</td>
+            <td>${o.promo || '-'}</td>
+            <td><strong>${o.total} EGP</strong></td>
+            <td>
+              <select data-order-status="${o.id}" style="background:var(--bg);color:var(--text);border:1px solid var(--border);padding:5px;border-radius:6px;">
+                <option value="pending" ${o.status==='pending'?'selected':''}>قيد المراجعة</option>
+                <option value="shipped" ${o.status==='shipped'?'selected':''}>تم الشحن</option>
+                <option value="delivered" ${o.status==='delivered'?'selected':''}>تم التسليم</option>
+              </select>
+            </td>
+          </tr>`).join('') : `<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">مفيش أوردرات وصلت لسه</td></tr>`;
+        document.querySelectorAll('[data-order-status]').forEach(sel => {
+          sel.onchange = async () => {
+            await updateDoc(doc(db, 'orders', sel.dataset.orderStatus), { status: sel.value });
+            toast('تم تحديث حالة الأوردر');
+          };
+        });
+        renderStats();
+      });
+    }
+
+    // Add Product
+    document.getElementById('productForm').onsubmit = async (e) => {
+      e.preventDefault();
+      const sizes = document.getElementById('pSizes').value.split(',').map(s => s.trim()).filter(Boolean);
+      await addDoc(collection(db, 'products'), {
+        nameAr: document.getElementById('pNameAr').value.trim(),
+        nameEn: document.getElementById('pNameEn').value.trim(),
+        price: Number(document.getElementById('pPrice').value),
+        oldPrice: Number(document.getElementById('pOldPrice').value) || 0,
+        category: document.getElementById('pCategory').value,
+        image: document.getElementById('pImgUrl').value.trim(),
+        sizes: sizes.length ? sizes : ['M','L','XL'],
+        createdAt: Date.now()
+      });
+      document.getElementById('productForm').reset();
+      document.getElementById('pSizes').value = 'S,M,L,XL,XXL';
+      toast('تم نشر المنتج لايف لكل العملاء!');
     };
 
-    document.getElementById('promoForm').onsubmit = (e) => {
+    // Add Promo
+    document.getElementById('promoForm').onsubmit = async (e) => {
       e.preventDefault();
-      promos.unshift({
-        code: document.getElementById('promoCode').value.trim().toUpperCase(),
+      const code = document.getElementById('promoCode').value.trim().toUpperCase();
+      await setDoc(doc(db, 'promos', code), {
+        code,
         percent: Number(document.getElementById('promoPercent').value),
         active: document.getElementById('promoActive').value === 'true'
       });
-      saveAll(); renderAll(); document.getElementById('promoForm').reset(); toast('تم إضافة كود الخصم!');
+      document.getElementById('promoForm').reset();
+      toast('تم إضافة كود الخصم لايف!');
     };
 
-    document.getElementById('saveSettingsBtn').onclick = () => {
-      settings.shippingFee = Number(document.getElementById('sShippingFee').value) || 0;
-      settings.freeShipMinQty = Number(document.getElementById('sFreeShipMin').value) || 2;
-      settings.bannerAr = document.getElementById('sBannerAr').value.trim();
-      settings.bannerEn = document.getElementById('sBannerEn').value.trim();
-      settings.bannerEnabled = document.getElementById('sBannerOn').value === 'true';
-      const newP = document.getElementById('sNewPass').value.trim();
-      if (newP.length >= 4) {
-        adminPass = newP;
-        localStorage.setItem('js_admin_pass', adminPass);
-        document.getElementById('sNewPass').value = '';
-      }
-      saveAll(); renderAll(); toast('تم حفظ الإعدادات!');
+    // Save Design
+    document.getElementById('saveDesignBtn').onclick = async () => {
+      currentSettings = {
+        ...currentSettings,
+        storeName: document.getElementById('sStoreName').value.trim() || '𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store',
+        heroTag: document.getElementById('sHeroTag').value.trim(),
+        heroTitleAr: document.getElementById('sHeroTitleAr').value.trim(),
+        heroTitleEn: document.getElementById('sHeroTitleEn').value.trim(),
+        heroDescAr: document.getElementById('sHeroDescAr').value.trim(),
+        heroDescEn: document.getElementById('sHeroDescEn').value.trim(),
+        accentColor: document.getElementById('sAccentColor').value,
+        defaultTheme: document.getElementById('sDefaultTheme').value,
+        bannerEnabled: document.getElementById('sBannerOn').value === 'true',
+        bannerAr: document.getElementById('sBannerAr').value.trim(),
+        bannerEn: document.getElementById('sBannerEn').value.trim()
+      };
+      await setDoc(doc(db, 'config', 'store'), currentSettings);
+      document.getElementById('adminBrandLabel').textContent = currentSettings.storeName;
+      toast('تم تحديث شكل الستور لايف!');
+    };
+
+    // Save Shipping
+    document.getElementById('saveShippingBtn').onclick = async () => {
+      currentSettings = {
+        ...currentSettings,
+        shippingFee: Number(document.getElementById('sShippingFee').value) || 0,
+        freeShipMinQty: Number(document.getElementById('sFreeShipMin').value) || 2,
+        whatsapp: document.getElementById('sWhatsapp').value.trim()
+      };
+      await setDoc(doc(db, 'config', 'store'), currentSettings);
+      toast('تم حفظ إعدادات الشحن والواتساب!');
     };
   </script>
 </body>
