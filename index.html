@@ -30,179 +30,37 @@
       --accent-text: #ffffff;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Cairo', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      transition: background 0.25s, color 0.25s;
-      overflow-x: hidden;
-    }
+    body { font-family: 'Cairo', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: background 0.25s, color 0.25s; overflow-x: hidden; }
     .brand-font { font-family: 'UnifrakturMaguntia', Georgia, serif; }
     .gta-font { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 2px; }
 
-    /* Promo Banner */
-    .promo-banner {
-      background: var(--accent);
-      color: var(--accent-text);
-      text-align: center;
-      padding: 8px 16px;
-      font-size: 0.85rem;
-      font-weight: 800;
-      display: none;
-    }
+    .promo-banner { background: var(--accent); color: var(--accent-text); text-align: center; padding: 8px 16px; font-size: 0.85rem; font-weight: 800; display: none; }
 
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: color-mix(in srgb, var(--bg) 88%, transparent);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
+    header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav { max-width: 1200px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
     .logo { font-size: 1.75rem; color: var(--text); text-decoration: none; }
     .nav-actions { display: flex; align-items: center; gap: 8px; }
-    .icon-btn {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 7px 12px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .cart-badge {
-      background: var(--accent);
-      color: var(--accent-text);
-      border-radius: 999px;
-      padding: 1px 7px;
-      font-size: 0.75rem;
-      font-weight: 900;
-    }
+    .icon-btn { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 7px 12px; border-radius: 8px; font-family: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .cart-badge { background: var(--accent); color: var(--accent-text); border-radius: 999px; padding: 1px 7px; font-size: 0.75rem; font-weight: 900; }
 
-    .hero {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 60px 20px 40px;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px;
-      align-items: center;
-    }
-    .hero-tag {
-      display: inline-block;
-      font-size: 0.78rem;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      padding: 4px 12px;
-      border-radius: 999px;
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
+    .hero { max-width: 1200px; margin: 0 auto; padding: 60px 20px 40px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
+    .hero-tag { display: inline-block; font-size: 0.78rem; border: 1px solid var(--border); background: var(--surface); padding: 4px 12px; border-radius: 999px; color: var(--muted); margin-bottom: 16px; }
     .hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.5rem); font-weight: 900; line-height: 1.15; margin-bottom: 14px; }
     .hero p { color: var(--muted); max-width: 520px; margin-bottom: 24px; }
-    .btn-primary {
-      background: var(--accent);
-      color: var(--accent-text);
-      border: none;
-      padding: 12px 24px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.95rem;
-      cursor: pointer;
-    }
-    .hero-art {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 36px;
-      text-align: center;
-    }
+    .btn-primary { background: var(--accent); color: var(--accent-text); border: none; padding: 12px 24px; border-radius: 8px; font-family: inherit; font-weight: 800; font-size: 0.95rem; cursor: pointer; }
+    .hero-art { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 36px; text-align: center; }
 
-    .controls {
-      max-width: 1200px;
-      margin: 0 auto 24px;
-      padding: 0 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      justify-content: space-between;
-    }
+    .controls { max-width: 1200px; margin: 0 auto 24px; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
     .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 7px 14px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
+    .filter-btn { background: transparent; color: var(--muted); border: 1px solid var(--border); padding: 7px 14px; border-radius: 999px; font-family: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
     .filter-btn.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
-    .search-input {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-family: inherit;
-      min-width: 220px;
-      outline: none;
-    }
+    .search-input { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; font-family: inherit; min-width: 220px; outline: none; }
 
-    .grid {
-      max-width: 1200px;
-      margin: 0 auto 72px;
-      padding: 0 20px;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .card-img {
-      background: var(--surface-2);
-      height: 240px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
+    .grid { max-width: 1200px; margin: 0 auto 72px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .card-img { background: var(--surface-2); height: 240px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
     .card-img img { width: 100%; height: 100%; object-fit: cover; }
-    .sale-badge {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: var(--accent);
-      color: var(--accent-text);
-      font-size: 0.72rem;
-      font-weight: 900;
-      padding: 3px 8px;
-      border-radius: 6px;
-    }
+    .sale-badge { position: absolute; top: 10px; right: 10px; background: var(--accent); color: var(--accent-text); font-size: 0.72rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; }
     .card-body { padding: 16px; flex: 1; display: flex; flex-direction: column; }
     .card-cat { font-size: 0.75rem; color: var(--muted); }
     .card-title { font-size: 1.05rem; font-weight: 800; margin: 4px 0 6px; }
@@ -213,35 +71,15 @@
     .size-pill.selected { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
     .card-body .btn-primary { margin-top: auto; width: 100%; padding: 10px; font-size: 0.9rem; }
 
-    .overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.65);
-      z-index: 60;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
+    .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 60; display: none; align-items: center; justify-content: center; padding: 16px; }
     .overlay.open { display: flex; }
-    .drawer {
-      position: fixed;
-      top: 0; bottom: 0;
-      width: min(400px, 100%);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      z-index: 70;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.25s ease;
-    }
+    .drawer { position: fixed; top: 0; bottom: 0; width: min(400px, 100%); background: var(--surface); border: 1px solid var(--border); z-index: 70; display: flex; flex-direction: column; transition: transform 0.25s ease; }
     html[dir="rtl"] .drawer { left: 0; transform: translateX(-100%); }
     html[dir="ltr"] .drawer { right: 0; transform: translateX(100%); }
     .drawer.open { transform: translateX(0) !important; }
-    .drawer-header, .drawer-footer { padding: 16px 20px; border-color: var(--border); }
-    .drawer-header { border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .drawer-header { padding: 16px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
     .drawer-body { padding: 16px 20px; flex: 1; overflow-y: auto; }
-    .drawer-footer { border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 10px; }
+    .drawer-footer { padding: 16px 20px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 10px; }
     .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); }
     .qty-btn { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); width: 26px; height: 26px; border-radius: 6px; cursor: pointer; font-weight: 800; }
 
@@ -250,10 +88,7 @@
     .field label { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
     .field input { background: var(--bg); color: var(--text); border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; font-family: inherit; outline: none; }
 
-    .mission-overlay {
-      position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.92);
-      display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px;
-    }
+    .mission-overlay { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.92); display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
     .mission-overlay.open { display: flex; }
     .mission-title { font-family: 'UnifrakturMaguntia', Georgia, serif; font-size: clamp(3rem, 9vw, 5.5rem); color: var(--gta-gold); }
     .mission-sub { font-family: 'Oswald', sans-serif; font-size: clamp(1.5rem, 4vw, 2.5rem); color: #fff; letter-spacing: 3px; margin: 12px 0 24px; }
@@ -270,7 +105,7 @@
 
   <header>
     <div class="nav">
-      <a class="logo brand-font" href="#">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</a>
+      <a class="logo brand-font" id="storeLogo" href="#">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</a>
       <div class="nav-actions">
         <button class="icon-btn" id="langBtn">EN</button>
         <button class="icon-btn" id="themeBtn">☀️</button>
@@ -285,13 +120,13 @@
   <main>
     <section class="hero">
       <div>
-        <span class="hero-tag gta-font">DROP 01 — GROVE STREET EDITION</span>
-        <h1 data-i18n="heroTitle">ملابس رياضية بستايل شوارع سانتوس</h1>
-        <p data-i18n="heroDesc">تراكات جاهزة وخامات تقيلة للجيم والشارع بتصميم بسيط ومودرن. الدفع عند الاستلام لجميع المحافظات.</p>
+        <span class="hero-tag gta-font" id="heroTag">DROP 01 — GROVE STREET EDITION</span>
+        <h1 id="heroTitle">ملابس رياضية بستايل شوارع سانتوس</h1>
+        <p id="heroDesc">تراكات جاهزة وخامات تقيلة للجيم والشارع بتصميم بسيط ومودرن. الدفع عند الاستلام لجميع المحافظات.</p>
         <a href="#catalog"><button class="btn-primary" data-i18n="shopNow">تسوق الآن</button></a>
       </div>
       <div class="hero-art">
-        <div class="brand-font" style="font-size: 2.6rem;">𝕵𝖆𝖒𝖆𝖎𝖈𝖆</div>
+        <div class="brand-font" style="font-size: 2.6rem;" id="heroArtName">𝕵𝖆𝖒𝖆𝖎𝖈𝖆</div>
         <div class="gta-font" style="color: var(--muted); margin-top: 6px;">ATHLETIC CLUB</div>
       </div>
     </section>
@@ -305,7 +140,7 @@
   </main>
 
   <footer>
-    <p>© 2026 <span class="brand-font" style="font-size:1.05rem;">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</span> — <span data-i18n="footerCopy">جميع الحقوق محفوظة</span></p>
+    <p>© 2026 <span class="brand-font" id="footerBrand" style="font-size:1.05rem;">𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store</span> — <span data-i18n="footerCopy">جميع الحقوق محفوظة</span></p>
   </footer>
 
   <!-- Cart Drawer -->
@@ -349,7 +184,7 @@
         <div class="field"><label data-i18n="custName">الاسم بالكامل</label><input type="text" id="custName" required /></div>
         <div class="field"><label data-i18n="custPhone">رقم الموبايل</label><input type="tel" id="custPhone" required /></div>
         <div class="field"><label data-i18n="custAddress">العنوان / المحافظة</label><input type="text" id="custAddress" required /></div>
-        <button type="submit" class="btn-primary" style="width:100%;" data-i18n="confirmOrder">تأكيد الطلب (الدفع عند الاستلام)</button>
+        <button type="submit" class="btn-primary" id="confirmOrderBtn" style="width:100%;" data-i18n="confirmOrder">تأكيد الطلب (الدفع عند الاستلام)</button>
       </form>
     </div>
   </div>
@@ -359,15 +194,31 @@
     <div class="mission-title">Mission Passed!</div>
     <div class="mission-sub">RESPECT +</div>
     <p style="color:#d4d4d4; margin-bottom:20px;" data-i18n="orderSuccessMsg">تم استلام طلبك بنجاح! هنتواصل معاك قريب جداً لتأكيد الشحن.</p>
-    <button class="btn-primary" id="closeMissionBtn" data-i18n="continueShop">متابعة التسوق</button>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center;">
+      <a id="waLinkBtn" href="#" target="_blank" style="display:none;"><button class="btn-primary">إرسال الطلب واتساب</button></a>
+      <button class="btn-primary" id="closeMissionBtn" data-i18n="continueShop">متابعة التسوق</button>
+    </div>
   </div>
 
-  <script>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getFirestore, collection, doc, addDoc, onSnapshot, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDmlGjqW-iXhM1uZOb3v4-ketu0PXBW-pw",
+      authDomain: "jamaica-store.firebaseapp.com",
+      projectId: "jamaica-store",
+      storageBucket: "jamaica-store.firebasestorage.app",
+      messagingSenderId: "1061375005044",
+      appId: "1:1061375005044:web:5af29a9b5e5c3539b99c21"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
     const I18N = {
       ar: {
-        cart: 'السلة', heroTitle: 'ملابس رياضية بستايل شوارع سانتوس',
-        heroDesc: 'تراكات جاهزة وخامات تقيلة للجيم والشارع بتصميم بسيط ومودرن. الدفع عند الاستلام لجميع المحافظات.',
-        shopNow: 'تسوق الآن', searchPlaceholder: 'ابحث عن تراك أو منتج...',
+        cart: 'السلة', shopNow: 'تسوق الآن', searchPlaceholder: 'ابحث عن تراك أو منتج...',
         all: 'الكل', tracks: 'تراكات', hoodies: 'هوديز', oversized: 'أوفر سايز', shorts: 'شورتات',
         addToCart: 'إضافة للسلة', cartTitle: 'سلة المشتريات', emptyCart: 'السلة فاضية حالياً',
         apply: 'تطبيق', discount: 'الخصم', shipping: 'الشحن', free: 'مجاني', total: 'الإجمالي',
@@ -378,9 +229,7 @@
         continueShop: 'متابعة التسوق', footerCopy: 'جميع الحقوق محفوظة'
       },
       en: {
-        cart: 'Cart', heroTitle: 'Street-Ready Athletic Wear',
-        heroDesc: 'Ready-to-ship heavyweight tracks crafted for gym and street. Cash on Delivery nationwide.',
-        shopNow: 'Shop Now', searchPlaceholder: 'Search tracks or gear...',
+        cart: 'Cart', shopNow: 'Shop Now', searchPlaceholder: 'Search tracks or gear...',
         all: 'All', tracks: 'Tracks', hoodies: 'Hoodies', oversized: 'Oversized', shorts: 'Shorts',
         addToCart: 'Add to Cart', cartTitle: 'Shopping Cart', emptyCart: 'Your cart is empty',
         apply: 'Apply', discount: 'Discount', shipping: 'Shipping', free: 'FREE', total: 'Total',
@@ -392,25 +241,27 @@
       }
     };
 
-    const DEFAULT_SETTINGS = {
-      shippingFee: 60, freeShipMinQty: 2, bannerEnabled: true,
-      bannerAr: 'شحن مجاني عند طلب قطعتين أو أكثر • استخدم كود GROVE15 لخصم 15%',
-      bannerEn: 'FREE shipping on 2+ items • Use code GROVE15 for 15% OFF'
+    let settings = {
+      storeName: '𝕵𝖆𝖒𝖆𝖎𝖈𝖆 Store',
+      heroTag: 'DROP 01 — GROVE STREET EDITION',
+      heroTitleAr: 'ملابس رياضية بستايل شوارع سانتوس',
+      heroTitleEn: 'Street-Ready Athletic Wear',
+      heroDescAr: 'تراكات جاهزة وخامات تقيلة للجيم والشارع بتصميم بسيط ومودرن. الدفع عند الاستلام لجميع المحافظات.',
+      heroDescEn: 'Ready-to-ship heavyweight tracks crafted for gym and street. Cash on Delivery nationwide.',
+      accentColor: '#ffffff',
+      defaultTheme: 'dark',
+      bannerEnabled: true,
+      bannerAr: '',
+      bannerEn: '',
+      shippingFee: 60,
+      freeShipMinQty: 2,
+      whatsapp: ''
     };
-    const DEFAULT_PROMOS = [{ code: 'GROVE15', percent: 15, active: true }];
-    const DEFAULT_PRODUCTS = [
-      { id: 1, nameAr: 'تراك غروف أسود كلاسيك', nameEn: 'Grove Classic Black Track', price: 850, oldPrice: 1050, category: 'tracks', sizes: ['S','M','L','XL','XXL'], image: '' },
-      { id: 2, nameAr: 'تراك سانتوس أبيض مونوكروم', nameEn: 'Santos Mono White Track', price: 890, oldPrice: 0, category: 'tracks', sizes: ['M','L','XL'], image: '' },
-      { id: 3, nameAr: 'هودي هيفي ويت أسود', nameEn: 'Heavyweight Black Hoodie', price: 750, oldPrice: 900, category: 'hoodies', sizes: ['M','L','XL','XXL'], image: '' },
-      { id: 4, nameAr: 'تيشيرت بامب كوفر أوفر سايز', nameEn: 'Oversized Pump Cover Tee', price: 420, oldPrice: 0, category: 'oversized', sizes: ['S','M','L','XL'], image: '' }
-    ];
 
     let lang = localStorage.getItem('js_lang') || 'ar';
     let theme = localStorage.getItem('js_theme') || 'dark';
-    let products = JSON.parse(localStorage.getItem('js_products')) || DEFAULT_PRODUCTS;
-    let promos = JSON.parse(localStorage.getItem('js_promos')) || DEFAULT_PROMOS;
-    let settings = JSON.parse(localStorage.getItem('js_settings')) || DEFAULT_SETTINGS;
-    let orders = JSON.parse(localStorage.getItem('js_orders')) || [];
+    let products = [];
+    let promos = [];
     let cart = JSON.parse(localStorage.getItem('js_cart')) || [];
     let appliedPromo = null;
     let currentFilter = 'all';
@@ -424,7 +275,17 @@
       localStorage.setItem('js_theme', theme);
     }
 
-    function applyBanner() {
+    function applySettingsToUI() {
+      document.title = settings.storeName;
+      document.getElementById('storeLogo').textContent = settings.storeName;
+      document.getElementById('footerBrand').textContent = settings.storeName;
+      document.getElementById('heroArtName').textContent = settings.storeName.replace(/store/i, '').trim() || settings.storeName;
+      document.getElementById('heroTag').textContent = settings.heroTag || '';
+      document.getElementById('heroTitle').textContent = lang === 'ar' ? settings.heroTitleAr : settings.heroTitleEn;
+      document.getElementById('heroDesc').textContent = lang === 'ar' ? settings.heroDescAr : settings.heroDescEn;
+      if (settings.accentColor && theme === 'dark') {
+        document.documentElement.style.setProperty('--accent', settings.accentColor);
+      }
       const b = document.getElementById('promoBanner');
       if (settings.bannerEnabled && (settings.bannerAr || settings.bannerEn)) {
         b.textContent = lang === 'ar' ? settings.bannerAr : settings.bannerEn;
@@ -441,7 +302,7 @@
         if (t[el.dataset.i18n]) el.textContent = t[el.dataset.i18n];
       });
       document.getElementById('searchInput').placeholder = t.searchPlaceholder;
-      applyBanner();
+      applySettingsToUI();
       renderFilters();
       renderProducts();
       renderCart();
@@ -460,16 +321,18 @@
     function renderFilters() {
       const t = I18N[lang];
       document.getElementById('filterBar').innerHTML = ['all','tracks','hoodies','oversized','shorts'].map(c =>
-        `<button class="filter-btn ${currentFilter === c ? 'active' : ''}" onclick="setFilter('${c}')">${t[c]}</button>`
+        `<button class="filter-btn ${currentFilter === c ? 'active' : ''}" data-filter="${c}">${t[c]}</button>`
       ).join('');
+      document.querySelectorAll('[data-filter]').forEach(btn => {
+        btn.onclick = () => { currentFilter = btn.dataset.filter; renderFilters(); renderProducts(); };
+      });
     }
-    window.setFilter = (c) => { currentFilter = c; renderFilters(); renderProducts(); };
 
     function renderProducts() {
       const q = document.getElementById('searchInput').value.trim().toLowerCase();
       const t = I18N[lang];
-      const list = products.filter(p => (currentFilter === 'all' || p.category === currentFilter) && (p.nameAr.toLowerCase().includes(q) || p.nameEn.toLowerCase().includes(q)));
-      document.getElementById('productGrid').innerHTML = list.map(p => {
+      const list = products.filter(p => (currentFilter === 'all' || p.category === currentFilter) && ((p.nameAr || '').toLowerCase().includes(q) || (p.nameEn || '').toLowerCase().includes(q)));
+      document.getElementById('productGrid').innerHTML = list.length ? list.map(p => {
         const name = lang === 'ar' ? p.nameAr : p.nameEn;
         const sizes = p.sizes || ['M','L','XL'];
         if (!selectedSizes[p.id]) selectedSizes[p.id] = sizes[0];
@@ -487,24 +350,29 @@
               ${p.oldPrice > p.price ? `<span class="old-price">${p.oldPrice} EGP</span>` : ''}
             </div>
             <div class="card-sizes">
-              ${sizes.map(s => `<span class="size-pill ${selectedSizes[p.id] === s ? 'selected' : ''}" onclick="pickSize(${p.id}, '${s}')">${s}</span>`).join('')}
+              ${sizes.map(s => `<span class="size-pill ${selectedSizes[p.id] === s ? 'selected' : ''}" data-pick="${p.id}|${s}">${s}</span>`).join('')}
             </div>
-            <button class="btn-primary" onclick="addToCart(${p.id})">${t.addToCart}</button>
+            <button class="btn-primary" data-add="${p.id}">${t.addToCart}</button>
           </div>
         </article>`;
-      }).join('');
-    }
-    window.pickSize = (id, s) => { selectedSizes[id] = s; renderProducts(); };
+      }).join('') : `<p style="color:var(--muted); text-align:center; grid-column:1/-1; padding:40px 0;">لا توجد منتجات حالياً</p>`;
 
-    window.addToCart = (id) => {
+      document.querySelectorAll('[data-pick]').forEach(el => {
+        el.onclick = () => { const [id, s] = el.dataset.pick.split('|'); selectedSizes[id] = s; renderProducts(); };
+      });
+      document.querySelectorAll('[data-add]').forEach(el => {
+        el.onclick = () => addToCart(el.dataset.add);
+      });
+    }
+
+    function addToCart(id) {
       const p = products.find(x => x.id === id);
       if (!p) return;
       const size = selectedSizes[id] || 'L';
       const ex = cart.find(c => c.id === id && c.size === size);
       if (ex) ex.qty++; else cart.push({ id: p.id, nameAr: p.nameAr, nameEn: p.nameEn, price: p.price, size, qty: 1 });
       saveCart(); renderCart(); openCart();
-    };
-    window.updateQty = (idx, d) => { cart[idx].qty += d; if (cart[idx].qty <= 0) cart.splice(idx, 1); saveCart(); renderCart(); };
+    }
 
     function renderCart() {
       const t = I18N[lang];
@@ -524,11 +392,19 @@
           <div style="font-size:0.8rem;color:var(--muted);">${item.size} • ${item.price} EGP</div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
-          <button class="qty-btn" onclick="updateQty(${idx}, -1)">-</button>
+          <button class="qty-btn" data-qty="${idx}|-1">-</button>
           <span>${item.qty}</span>
-          <button class="qty-btn" onclick="updateQty(${idx}, 1)">+</button>
+          <button class="qty-btn" data-qty="${idx}|1">+</button>
         </div>
       </div>`).join('');
+      document.querySelectorAll('[data-qty]').forEach(btn => {
+        btn.onclick = () => {
+          const [idx, d] = btn.dataset.qty.split('|').map(Number);
+          cart[idx].qty += d;
+          if (cart[idx].qty <= 0) cart.splice(idx, 1);
+          saveCart(); renderCart();
+        };
+      });
       const sub = cart.reduce((s, i) => s + i.price * i.qty, 0);
       const disc = appliedPromo ? Math.round(sub * appliedPromo.percent / 100) : 0;
       const ship = totalItems >= settings.freeShipMinQty ? 0 : settings.shippingFee;
@@ -559,32 +435,66 @@
       if (audio) { audio.currentTime = 0; audio.play().catch(() => {}); }
     }
 
-    document.getElementById('checkoutForm').onsubmit = (e) => {
+    document.getElementById('checkoutForm').onsubmit = async (e) => {
       e.preventDefault();
       if (!cart.length) return;
+      const btn = document.getElementById('confirmOrderBtn');
+      btn.disabled = true;
       const totalItems = cart.reduce((s, i) => s + i.qty, 0);
       const sub = cart.reduce((s, i) => s + i.price * i.qty, 0);
       const disc = appliedPromo ? Math.round(sub * appliedPromo.percent / 100) : 0;
       const ship = totalItems >= settings.freeShipMinQty ? 0 : settings.shippingFee;
-      orders.unshift({
-        id: Date.now().toString().slice(-5),
+      const orderNum = Date.now().toString().slice(-5);
+      const itemsText = cart.map(i => `${i.nameEn} (${i.size}) x${i.qty}`).join(', ');
+      const total = sub - disc + ship;
+      const orderData = {
+        orderNum,
         name: document.getElementById('custName').value.trim(),
         phone: document.getElementById('custPhone').value.trim(),
         address: document.getElementById('custAddress').value.trim(),
-        items: cart.map(i => `${i.nameEn} (${i.size}) x${i.qty}`).join(', '),
+        items: itemsText,
         promo: appliedPromo ? appliedPromo.code : '',
-        total: sub - disc + ship,
-        status: 'pending'
-      });
-      localStorage.setItem('js_orders', JSON.stringify(orders));
+        total,
+        status: 'pending',
+        createdAt: Date.now()
+      };
+      try {
+        await addDoc(collection(db, 'orders'), orderData);
+      } catch (err) {
+        console.error(err);
+      }
+      const waBtn = document.getElementById('waLinkBtn');
+      if (settings.whatsapp) {
+        const waText = encodeURIComponent(`طلب جديد #${orderNum}\nالاسم: ${orderData.name}\nالموبايل: ${orderData.phone}\nالعنوان: ${orderData.address}\nالطلبات: ${itemsText}\nالإجمالي: ${total} EGP`);
+        waBtn.href = `https://wa.me/${settings.whatsapp}?text=${waText}`;
+        waBtn.style.display = 'inline-block';
+      } else waBtn.style.display = 'none';
+
       cart = []; appliedPromo = null; saveCart(); renderCart();
       document.getElementById('checkoutOverlay').classList.remove('open');
       document.getElementById('checkoutForm').reset();
       document.getElementById('missionOverlay').classList.add('open');
       playMissionPassed();
+      btn.disabled = false;
     };
 
-    document.getElementById('themeBtn').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; applyTheme(); };
+    // Live Firebase Listeners
+    onSnapshot(doc(db, 'config', 'store'), (snap) => {
+      if (snap.exists()) {
+        settings = { ...settings, ...snap.data() };
+        applySettingsToUI();
+        renderCart();
+      }
+    });
+    onSnapshot(query(collection(db, 'products'), orderBy('createdAt', 'desc')), (snap) => {
+      products = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      renderProducts();
+    });
+    onSnapshot(collection(db, 'promos'), (snap) => {
+      promos = snap.docs.map(d => d.data());
+    });
+
+    document.getElementById('themeBtn').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; applyTheme(); applySettingsToUI(); };
     document.getElementById('langBtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; applyLang(); };
     document.getElementById('searchInput').oninput = renderProducts;
     document.getElementById('cartBtn').onclick = openCart;
